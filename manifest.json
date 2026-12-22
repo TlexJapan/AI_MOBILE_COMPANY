@@ -1,0 +1,11 @@
+{
+  "name": "AI MOBILE COMPANY",
+  "short_name": "AI COMPANY",
+  "description": "20人のAI社員を管理する司令室",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080e19",
+  "theme_color": "#0b1220"
+}
