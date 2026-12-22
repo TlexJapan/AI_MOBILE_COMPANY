@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="AI MOBILE COMPANY - 20人のAI社員を管理する司令室">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <title>AI MOBILE COMPANY</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">AI</div><div><strong>AI MOBILE</strong><small>COMPANY</small></div></div>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav">
+        <button class="nav-item active" data-view="dashboard"><span>▦</span> ダッシュボード</button>
+        <button class="nav-item" data-view="employees"><span>♙</span> 社員名簿 <b>20</b></button>
+        <button class="nav-item" data-view="meeting"><span>◉</span> 会議室</button>
+        <button class="nav-item" data-view="tasks"><span>▤</span> 業務管理</button>
+        <button class="nav-item" data-view="activity"><span>◷</span> 活動ログ</button>
+        <button class="nav-item" data-view="permissions"><span>◇</span> 権限・安全管理</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="system-dot"></div><span>ローカルデモモード</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="メニュー">☰</button>
+        <div><div class="eyebrow">OPERATIONS CENTER / 001</div><h1 id="pageTitle">ダッシュボード</h1></div>
+        <div class="top-actions"><span class="status-pill"><i></i> <span id="runStatus">停止中</span></span><button class="avatar" title="管理者">管</button></div>
+      </header>
+      <section class="content" id="viewRoot"></section>
+      <footer>AI MOBILE COMPANY <span>・</span> Prototype 0.1 <span>・</span> 端末操作は未接続</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
