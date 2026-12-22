@@ -60,3 +60,4 @@ document.querySelectorAll(".nav-item").forEach(b=>b.addEventListener("click",()=
 $("#menuToggle").addEventListener("click",()=>$("#sidebar").classList.toggle("open"));
 if("serviceWorker" in navigator && location.protocol.startsWith("http")){window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));}
 render();
+window.AIMC_EMPLOYEES = employees;
